@@ -1,0 +1,1190 @@
+{
+  ".gemini/settings.json": {
+    "mtime": 1797512565.0525832,
+    "seen": 1797535092.2452629,
+    "ast_hash": "3843a5553ef9eb300d21bd8ed99f6f2d",
+    "semantic_hash": "3843a5553ef9eb300d21bd8ed99f6f2d"
+  },
+  ".vscode/settings.json": {
+    "mtime": 1797512565.0526369,
+    "seen": 1797535092.245267,
+    "ast_hash": "8ab8729084acaaa571a2c5e90f13a6ef",
+    "semantic_hash": "8ab8729084acaaa571a2c5e90f13a6ef"
+  },
+  "docker-compose.yml": {
+    "mtime": 1797533821.570489,
+    "seen": 1797535092.245269,
+    "ast_hash": "27aab0f1cb011420cea1be81ea71c3f1",
+    "semantic_hash": "27aab0f1cb011420cea1be81ea71c3f1"
+  },
+  "ragnarok/__init__.py": {
+    "mtime": 1797512565.0533123,
+    "seen": 1797535092.24527,
+    "ast_hash": "7f76212b3a49d2e4db155e3fe7f5a3d2",
+    "semantic_hash": "7f76212b3a49d2e4db155e3fe7f5a3d2"
+  },
+  "ragnarok/__main__.py": {
+    "mtime": 1797512565.0544016,
+    "seen": 1797535092.2452712,
+    "ast_hash": "1ca7d8de9e95347959c31abea716fb8b",
+    "semantic_hash": "1ca7d8de9e95347959c31abea716fb8b"
+  },
+  "ragnarok/agent/__init__.py": {
+    "mtime": 1797512565.0544016,
+    "seen": 1797535092.2452722,
+    "ast_hash": "9805381b198a9004a34f6665876ad819",
+    "semantic_hash": "9805381b198a9004a34f6665876ad819"
+  },
+  "ragnarok/agent/council.py": {
+    "mtime": 1797798518.2400656,
+    "seen": 1797798790.8008063,
+    "ast_hash": "5f2f9958c6efd5ce23dd7feb2d61a195",
+    "semantic_hash": ""
+  },
+  "ragnarok/agent/email_scheduler.py": {
+    "mtime": 1797512565.0544991,
+    "seen": 1797535092.245274,
+    "ast_hash": "b3f7b2eeeab98f6034a0727de66deab8",
+    "semantic_hash": "b3f7b2eeeab98f6034a0727de66deab8"
+  },
+  "ragnarok/agent/history.py": {
+    "mtime": 1797798877.151407,
+    "seen": 1797798935.4165137,
+    "ast_hash": "69c83be3306f242566024cd21fc2c590",
+    "semantic_hash": ""
+  },
+  "ragnarok/agent/loop.py": {
+    "mtime": 1797803878.599394,
+    "seen": 1797803915.5021608,
+    "ast_hash": "70a4ad0230ea31dbec7e6ce75c04578d",
+    "semantic_hash": ""
+  },
+  "ragnarok/agent/mesh_swarm.py": {
+    "mtime": 1797798518.261065,
+    "seen": 1797798790.8008113,
+    "ast_hash": "bfcc7a3d2874514409e7b93efd396cc8",
+    "semantic_hash": ""
+  },
+  "ragnarok/agent/planning.py": {
+    "mtime": 1797798846.7520556,
+    "seen": 1797798935.4165177,
+    "ast_hash": "764f8c19f86ec81f2131d0b99195091a",
+    "semantic_hash": ""
+  },
+  "ragnarok/agent/self_correction.py": {
+    "mtime": 1797798846.7720551,
+    "seen": 1797798935.416519,
+    "ast_hash": "1440649bf7083b22237428eac715bfd9",
+    "semantic_hash": ""
+  },
+  "ragnarok/agent/sessions.py": {
+    "mtime": 1797798461.4032784,
+    "seen": 1797798790.8008149,
+    "ast_hash": "5a45944d5106e3f4bc96e0f49984df18",
+    "semantic_hash": ""
+  },
+  "ragnarok/agent/swarm.py": {
+    "mtime": 1797798518.2510653,
+    "seen": 1797798790.8008158,
+    "ast_hash": "7b967e6b40a8c3b19f060f31c949c9ff",
+    "semantic_hash": ""
+  },
+  "ragnarok/channels/__init__.py": {
+    "mtime": 1797533716.2344651,
+    "seen": 1797535092.245282,
+    "ast_hash": "55128c36f981c74f49de96e6991d1b8a",
+    "semantic_hash": "55128c36f981c74f49de96e6991d1b8a"
+  },
+  "ragnarok/channels/bridge.py": {
+    "mtime": 1797798378.3860497,
+    "seen": 1797798790.8008182,
+    "ast_hash": "a6785d6c7193120b178d8ef87c3cb1b9",
+    "semantic_hash": ""
+  },
+  "ragnarok/cli.py": {
+    "mtime": 1797512565.0544991,
+    "seen": 1797535092.2452838,
+    "ast_hash": "b1b71cc6950241877aae22dcf4e483b3",
+    "semantic_hash": "b1b71cc6950241877aae22dcf4e483b3"
+  },
+  "ragnarok/config.py": {
+    "mtime": 1797802358.2809412,
+    "seen": 1797802452.1306798,
+    "ast_hash": "8080e3e0daba8ba863aabbb42426f2f2",
+    "semantic_hash": ""
+  },
+  "ragnarok/desktop/__init__.py": {
+    "mtime": 1797533716.2794764,
+    "seen": 1797535092.2452862,
+    "ast_hash": "4126bebca5d38cf0afe35ab1a5f8100e",
+    "semantic_hash": "4126bebca5d38cf0afe35ab1a5f8100e"
+  },
+  "ragnarok/desktop/tray.py": {
+    "mtime": 1797801758.0797944,
+    "seen": 1797801784.7083228,
+    "ast_hash": "db16a14e61ed198ac85250f909d9e979",
+    "semantic_hash": ""
+  },
+  "ragnarok/eval/__init__.py": {
+    "mtime": 1797512565.0544991,
+    "seen": 1797535092.245288,
+    "ast_hash": "783e3001c720827d12f5d0d4c8d4b37f",
+    "semantic_hash": "783e3001c720827d12f5d0d4c8d4b37f"
+  },
+  "ragnarok/eval/__main__.py": {
+    "mtime": 1797512565.055366,
+    "seen": 1797535092.2452888,
+    "ast_hash": "b22321295338d0e2aa73cafc56ffa525",
+    "semantic_hash": "b22321295338d0e2aa73cafc56ffa525"
+  },
+  "ragnarok/eval/benchmarks.py": {
+    "mtime": 1797512565.055366,
+    "seen": 1797535092.2452903,
+    "ast_hash": "2ab912988799bcd7f39f8a875ef2d7b4",
+    "semantic_hash": "2ab912988799bcd7f39f8a875ef2d7b4"
+  },
+  "ragnarok/eval/datasets.py": {
+    "mtime": 1797512565.055366,
+    "seen": 1797535092.2452912,
+    "ast_hash": "55353568c494262e5c661149933c92a3",
+    "semantic_hash": "55353568c494262e5c661149933c92a3"
+  },
+  "ragnarok/eval/runner.py": {
+    "mtime": 1797512565.055366,
+    "seen": 1797535092.2452922,
+    "ast_hash": "9155ce6331d169e93bdbcb57bb45164e",
+    "semantic_hash": "9155ce6331d169e93bdbcb57bb45164e"
+  },
+  "ragnarok/llm.py": {
+    "mtime": 1797802214.8120134,
+    "seen": 1797802248.3460188,
+    "ast_hash": "df3cfab05d50bcc5f8059d5ab4c2c4bd",
+    "semantic_hash": ""
+  },
+  "ragnarok/logging_setup.py": {
+    "mtime": 1797512565.055366,
+    "seen": 1797535092.2452943,
+    "ast_hash": "880e00bc70a8c57aca7aca8b79704f62",
+    "semantic_hash": "880e00bc70a8c57aca7aca8b79704f62"
+  },
+  "ragnarok/memory/__init__.py": {
+    "mtime": 1797512565.055366,
+    "seen": 1797535092.245295,
+    "ast_hash": "2b06069a2e2124edc8ef66dffbf63966",
+    "semantic_hash": "2b06069a2e2124edc8ef66dffbf63966"
+  },
+  "ragnarok/memory/agenda.py": {
+    "mtime": 1797783167.8368146,
+    "seen": 1797791642.983292,
+    "ast_hash": "81cd3b1e0e543894eb929acc1a64a57e",
+    "semantic_hash": ""
+  },
+  "ragnarok/memory/consolidation.py": {
+    "mtime": 1797512565.0558445,
+    "seen": 1797535092.2452972,
+    "ast_hash": "b572217a0ec93eb317b306890e30bc66",
+    "semantic_hash": "b572217a0ec93eb317b306890e30bc66"
+  },
+  "ragnarok/memory/db.py": {
+    "mtime": 1797519033.7638297,
+    "seen": 1797535092.245298,
+    "ast_hash": "d00242b2218435c5b5f3903c7b43f8f9",
+    "semantic_hash": "d00242b2218435c5b5f3903c7b43f8f9"
+  },
+  "ragnarok/memory/encrypted_db.py": {
+    "mtime": 1797512565.0558445,
+    "seen": 1797535092.2452989,
+    "ast_hash": "cb05b23566b633213c6fdcb79cca8877",
+    "semantic_hash": "cb05b23566b633213c6fdcb79cca8877"
+  },
+  "ragnarok/memory/facts.py": {
+    "mtime": 1797798681.4675825,
+    "seen": 1797798790.8008404,
+    "ast_hash": "e1883b53307f50ff0bcef8620164b8fa",
+    "semantic_hash": ""
+  },
+  "ragnarok/memory/knowledge_graph.py": {
+    "mtime": 1797512565.0558445,
+    "seen": 1797535092.245301,
+    "ast_hash": "84bfb10d2b52e8e75f255da2931b59e0",
+    "semantic_hash": "84bfb10d2b52e8e75f255da2931b59e0"
+  },
+  "ragnarok/memory/playbook.py": {
+    "mtime": 1797512565.0558445,
+    "seen": 1797535092.2453017,
+    "ast_hash": "a8d65a5311131da6c6f4a421d28de639",
+    "semantic_hash": "a8d65a5311131da6c6f4a421d28de639"
+  },
+  "ragnarok/memory/rag.py": {
+    "mtime": 1797798681.435583,
+    "seen": 1797798790.8008437,
+    "ast_hash": "d6d2734de596182a00e4e399122ade7f",
+    "semantic_hash": ""
+  },
+  "ragnarok/memory/recall.py": {
+    "mtime": 1797798681.450583,
+    "seen": 1797798790.800845,
+    "ast_hash": "09f41924d618926eabe537bd560997fa",
+    "semantic_hash": ""
+  },
+  "ragnarok/memory/working.py": {
+    "mtime": 1797512565.0558445,
+    "seen": 1797535092.2453046,
+    "ast_hash": "31c93fc304eb4f281af1e0f58ca49a5a",
+    "semantic_hash": "31c93fc304eb4f281af1e0f58ca49a5a"
+  },
+  "ragnarok/onboarding.py": {
+    "mtime": 1797533716.265473,
+    "seen": 1797535092.2453055,
+    "ast_hash": "ba3f40bec63347875ad0a67bbf2f7edc",
+    "semantic_hash": "ba3f40bec63347875ad0a67bbf2f7edc"
+  },
+  "ragnarok/safety/__init__.py": {
+    "mtime": 1797512565.0558445,
+    "seen": 1797535092.2453063,
+    "ast_hash": "aff17bc9505b7e8b1a6b54c3cde01108",
+    "semantic_hash": "aff17bc9505b7e8b1a6b54c3cde01108"
+  },
+  "ragnarok/safety/approval.py": {
+    "mtime": 1797801069.7075322,
+    "seen": 1797801784.7083533,
+    "ast_hash": "9468cb2351822a9511db1d0a9a1fa833",
+    "semantic_hash": ""
+  },
+  "ragnarok/safety/audit.py": {
+    "mtime": 1797512565.0565486,
+    "seen": 1797535092.2453084,
+    "ast_hash": "31aa8435aeea07907f2800cb14d340ed",
+    "semantic_hash": "31aa8435aeea07907f2800cb14d340ed"
+  },
+  "ragnarok/safety/audit_integrity.py": {
+    "mtime": 1797512565.0565486,
+    "seen": 1797535092.2453096,
+    "ast_hash": "f0d97ae88f8c79a41f67ab4edb7e52e2",
+    "semantic_hash": "f0d97ae88f8c79a41f67ab4edb7e52e2"
+  },
+  "ragnarok/safety/backup.py": {
+    "mtime": 1797512565.0565486,
+    "seen": 1797535092.2453105,
+    "ast_hash": "b821a8486868f8817004fa8071c167b0",
+    "semantic_hash": "b821a8486868f8817004fa8071c167b0"
+  },
+  "ragnarok/safety/csrf_guard.py": {
+    "mtime": 1797798350.71964,
+    "seen": 1797798790.8008566,
+    "ast_hash": "c6c4f737e80d9a7a99f05fc9f870f590",
+    "semantic_hash": ""
+  },
+  "ragnarok/safety/encryption.py": {
+    "mtime": 1797512565.0565486,
+    "seen": 1797535092.2453122,
+    "ast_hash": "21bd5c92ef3926f54226fb62fb07541d",
+    "semantic_hash": "21bd5c92ef3926f54226fb62fb07541d"
+  },
+  "ragnarok/safety/input_guard.py": {
+    "mtime": 1797512565.0565486,
+    "seen": 1797535092.2453132,
+    "ast_hash": "2ee22bf23552948f93ddd643c378099c",
+    "semantic_hash": "2ee22bf23552948f93ddd643c378099c"
+  },
+  "ragnarok/safety/permissions.py": {
+    "mtime": 1797798846.6540577,
+    "seen": 1797798935.4165685,
+    "ast_hash": "ba7d7deb9e0d7947c04436c632e2159f",
+    "semantic_hash": ""
+  },
+  "ragnarok/safety/prompt_injection.py": {
+    "mtime": 1797798350.7126403,
+    "seen": 1797798790.8008633,
+    "ast_hash": "944dfd2ec9f0ce4bcfc2edb2d06e09ca",
+    "semantic_hash": ""
+  },
+  "ragnarok/safety/rate_limiter.py": {
+    "mtime": 1797798350.7346396,
+    "seen": 1797798790.8008645,
+    "ast_hash": "56e5b5434b10336366c3e898da8f87e1",
+    "semantic_hash": ""
+  },
+  "ragnarok/safety/sandbox.py": {
+    "mtime": 1797798846.636058,
+    "seen": 1797798935.4165733,
+    "ast_hash": "97ae7934030789a85be404b28c3d32e0",
+    "semantic_hash": ""
+  },
+  "ragnarok/safety/secret_masker.py": {
+    "mtime": 1797798350.6996405,
+    "seen": 1797798790.8008664,
+    "ast_hash": "6c29f49d3cbf14074df3709bd3e4485b",
+    "semantic_hash": ""
+  },
+  "ragnarok/safety/token_rotation.py": {
+    "mtime": 1797512565.0565486,
+    "seen": 1797535092.245319,
+    "ast_hash": "5ec7bdc1028a41210c1260b13f043b9d",
+    "semantic_hash": "5ec7bdc1028a41210c1260b13f043b9d"
+  },
+  "ragnarok/safety/vault.py": {
+    "mtime": 1797798350.758639,
+    "seen": 1797798790.8008704,
+    "ast_hash": "6aa695cd41295362117dab619499380c",
+    "semantic_hash": ""
+  },
+  "ragnarok/skills/__init__.py": {
+    "mtime": 1797512565.0565486,
+    "seen": 1797535092.2453208,
+    "ast_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "semantic_hash": "d41d8cd98f00b204e9800998ecf8427e"
+  },
+  "ragnarok/skills/add_note.py": {
+    "mtime": 1797512565.0574815,
+    "seen": 1797535092.2453218,
+    "ast_hash": "3426dd506a4d1f82c0b2a17328aa2210",
+    "semantic_hash": "3426dd506a4d1f82c0b2a17328aa2210"
+  },
+  "ragnarok/skills/agenda_manager.py": {
+    "mtime": 1797512565.0574815,
+    "seen": 1797535092.2453225,
+    "ast_hash": "0e22db81fde520375e7ffdebabeacc5e",
+    "semantic_hash": "0e22db81fde520375e7ffdebabeacc5e"
+  },
+  "ragnarok/skills/automation_manager.py": {
+    "mtime": 1797534138.6957724,
+    "seen": 1797535092.2453234,
+    "ast_hash": "458524874556776cfa73182efc3d80fe",
+    "semantic_hash": "458524874556776cfa73182efc3d80fe"
+  },
+  "ragnarok/skills/capture_screen.py": {
+    "mtime": 1797798616.8099623,
+    "seen": 1797798790.8008764,
+    "ast_hash": "94df88a82ce834fb016ef5d540de3959",
+    "semantic_hash": ""
+  },
+  "ragnarok/skills/code_interpreter.py": {
+    "mtime": 1797798846.5840592,
+    "seen": 1797798935.4165862,
+    "ast_hash": "b56908607d048354cd1c7b1890a58b89",
+    "semantic_hash": ""
+  },
+  "ragnarok/skills/council_plan.py": {
+    "mtime": 1797512565.0574815,
+    "seen": 1797535092.245326,
+    "ast_hash": "77b2bd8c37ab633ea84534122846c5de",
+    "semantic_hash": "77b2bd8c37ab633ea84534122846c5de"
+  },
+  "ragnarok/skills/email_client.py": {
+    "mtime": 1797533716.2554703,
+    "seen": 1797535092.245327,
+    "ast_hash": "3245108cc605e4b9c62c1e60e6976d3a",
+    "semantic_hash": "3245108cc605e4b9c62c1e60e6976d3a"
+  },
+  "ragnarok/skills/fetch_web.py": {
+    "mtime": 1797798350.6926405,
+    "seen": 1797798790.8008807,
+    "ast_hash": "2d6dde0d911cb9d8ead6ffe236dcebdf",
+    "semantic_hash": ""
+  },
+  "ragnarok/skills/get_time.py": {
+    "mtime": 1797512565.0574815,
+    "seen": 1797535092.245329,
+    "ast_hash": "e5ff78b55e83020c730f2f3045f627a4",
+    "semantic_hash": "e5ff78b55e83020c730f2f3045f627a4"
+  },
+  "ragnarok/skills/gui_action.py": {
+    "mtime": 1797803851.9109652,
+    "seen": 1797803915.502243,
+    "ast_hash": "263de8c6910d18e85e4d3401067cb11a",
+    "semantic_hash": ""
+  },
+  "ragnarok/skills/list_dir.py": {
+    "mtime": 1797512565.0574815,
+    "seen": 1797535092.245331,
+    "ast_hash": "f143f5b11a62c84416f97811ebbb66f5",
+    "semantic_hash": "f143f5b11a62c84416f97811ebbb66f5"
+  },
+  "ragnarok/skills/mcp_hub.py": {
+    "mtime": 1797798681.5225813,
+    "seen": 1797798790.8008852,
+    "ast_hash": "d0f33274d835054da85a2d13416ea464",
+    "semantic_hash": ""
+  },
+  "ragnarok/skills/open_browser.py": {
+    "mtime": 1797803851.8929656,
+    "seen": 1797803915.5022466,
+    "ast_hash": "787d8259a205f41a7650818d35e32d79",
+    "semantic_hash": ""
+  },
+  "ragnarok/skills/playbook.py": {
+    "mtime": 1797512565.0574815,
+    "seen": 1797535092.2453334,
+    "ast_hash": "d86849d4a101e58b014e5aa2a38011b0",
+    "semantic_hash": "d86849d4a101e58b014e5aa2a38011b0"
+  },
+  "ragnarok/skills/rag_search.py": {
+    "mtime": 1797519077.8414843,
+    "seen": 1797535092.2453344,
+    "ast_hash": "865afdba8ed6252be4e13ed3cc6e5fbb",
+    "semantic_hash": "865afdba8ed6252be4e13ed3cc6e5fbb"
+  },
+  "ragnarok/skills/read_file.py": {
+    "mtime": 1797512565.0574815,
+    "seen": 1797535092.2453353,
+    "ast_hash": "b72e2f241fa60b2b99e2855f9e65e4fa",
+    "semantic_hash": "b72e2f241fa60b2b99e2855f9e65e4fa"
+  },
+  "ragnarok/skills/registry.py": {
+    "mtime": 1797512565.0574815,
+    "seen": 1797535092.2453363,
+    "ast_hash": "f50f47218eeb04443745e03adfc79ed7",
+    "semantic_hash": "f50f47218eeb04443745e03adfc79ed7"
+  },
+  "ragnarok/skills/remember.py": {
+    "mtime": 1797798681.4845822,
+    "seen": 1797798790.8008919,
+    "ast_hash": "e1833874785cc2cbb79b89ecd6b7c9da",
+    "semantic_hash": ""
+  },
+  "ragnarok/skills/search_files.py": {
+    "mtime": 1797512565.0574815,
+    "seen": 1797535092.2453382,
+    "ast_hash": "02a117a96dca88bd1ef270ed42f06fea",
+    "semantic_hash": "02a117a96dca88bd1ef270ed42f06fea"
+  },
+  "ragnarok/skills/streaming_voice.py": {
+    "mtime": 1797802632.9020605,
+    "seen": 1797802643.7603667,
+    "ast_hash": "b5323d0fa83970ca6bebbdd245b2f686",
+    "semantic_hash": ""
+  },
+  "ragnarok/skills/voice_listen.py": {
+    "mtime": 1797802632.890061,
+    "seen": 1797802643.7603712,
+    "ast_hash": "8aa1dcef5ae5508ad819af404498140d",
+    "semantic_hash": ""
+  },
+  "ragnarok/skills/voice_speak.py": {
+    "mtime": 1797798616.90896,
+    "seen": 1797798790.8009,
+    "ast_hash": "403603f9216337e1f1e969ce9071e48a",
+    "semantic_hash": ""
+  },
+  "ragnarok/skills/web_agent.py": {
+    "mtime": 1797798616.8729608,
+    "seen": 1797798790.8009012,
+    "ast_hash": "3ebec9136855e44b7f4f25ee91aa2188",
+    "semantic_hash": ""
+  },
+  "ragnarok/skills/write_file.py": {
+    "mtime": 1797798350.6646411,
+    "seen": 1797798790.8009021,
+    "ast_hash": "c1cde33554ab45892baca2f9b6563c9f",
+    "semantic_hash": ""
+  },
+  "ragnarok/triggers/__init__.py": {
+    "mtime": 1797512565.0574815,
+    "seen": 1797535092.2453437,
+    "ast_hash": "0e1e60f06001df9b6883c662c8e05682",
+    "semantic_hash": "0e1e60f06001df9b6883c662c8e05682"
+  },
+  "ragnarok/triggers/ambient_context.py": {
+    "mtime": 1797512565.0587883,
+    "seen": 1797535092.2453449,
+    "ast_hash": "803abe69be5507b9c2dc018bec5f4261",
+    "semantic_hash": "803abe69be5507b9c2dc018bec5f4261"
+  },
+  "ragnarok/triggers/automations.py": {
+    "mtime": 1797535928.1445181,
+    "seen": 1797536471.4201212,
+    "ast_hash": "24d3e9dfe827d04481fcd24a03f4b06b",
+    "semantic_hash": ""
+  },
+  "ragnarok/triggers/checkpoint.py": {
+    "mtime": 1797512565.0587883,
+    "seen": 1797535092.2453465,
+    "ast_hash": "1713e4b91204b273545d50e6b6a033a1",
+    "semantic_hash": "1713e4b91204b273545d50e6b6a033a1"
+  },
+  "ragnarok/triggers/scheduler.py": {
+    "mtime": 1797512565.0587883,
+    "seen": 1797535092.2453473,
+    "ast_hash": "55da6aa082f829ba003f6b8a7eb13205",
+    "semantic_hash": "55da6aa082f829ba003f6b8a7eb13205"
+  },
+  "ragnarok/triggers/shadow_worker.py": {
+    "mtime": 1797512565.0587883,
+    "seen": 1797535092.2453482,
+    "ast_hash": "5141c77e24c2a70ba4002b808371cfc8",
+    "semantic_hash": "5141c77e24c2a70ba4002b808371cfc8"
+  },
+  "ragnarok/triggers/watchdog.py": {
+    "mtime": 1797512565.0587883,
+    "seen": 1797535092.2453496,
+    "ast_hash": "928dd62b452e5ee931ca596bb1bc5bf6",
+    "semantic_hash": "928dd62b452e5ee931ca596bb1bc5bf6"
+  },
+  "ragnarok/ui/__init__.py": {
+    "mtime": 1797512565.0587883,
+    "seen": 1797535092.2453506,
+    "ast_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "semantic_hash": "d41d8cd98f00b204e9800998ecf8427e"
+  },
+  "ragnarok/ui/app.py": {
+    "mtime": 1797803878.5813944,
+    "seen": 1797803915.5022824,
+    "ast_hash": "b59df80ec6469a0a15380794ce590dfb",
+    "semantic_hash": ""
+  },
+  "ragnarok/ui/server.py": {
+    "mtime": 1797798681.5785801,
+    "seen": 1797798790.8009188,
+    "ast_hash": "93164cb49243e2c451105961619926d5",
+    "semantic_hash": ""
+  },
+  "ragnarok/ui/static/app.js": {
+    "mtime": 1797512565.0592284,
+    "seen": 1797535092.2453578,
+    "ast_hash": "71148e0a5bed1f2f98679b4775c0915c",
+    "semantic_hash": "71148e0a5bed1f2f98679b4775c0915c"
+  },
+  "ragnarok/ui/static/style.css": {
+    "mtime": 1797512565.0596018,
+    "seen": 1797535092.245359,
+    "ast_hash": "c6038ef4771a13e9a578decabeda58c5",
+    "semantic_hash": "c6038ef4771a13e9a578decabeda58c5"
+  },
+  "ragnarok/ui/static/three.min.js": {
+    "mtime": 1797512565.0611892,
+    "seen": 1797535092.2453597,
+    "ast_hash": "eb8549863a97355411c3259a3f93b8e1",
+    "semantic_hash": "eb8549863a97355411c3259a3f93b8e1"
+  },
+  "ragnarok/vision/__init__.py": {
+    "mtime": 1797512565.0611892,
+    "seen": 1797535092.2453606,
+    "ast_hash": "6fa48725cbfdce245b2f86eee109f9be",
+    "semantic_hash": "6fa48725cbfdce245b2f86eee109f9be"
+  },
+  "ragnarok/vision/screen_analyzer.py": {
+    "mtime": 1797798616.8329618,
+    "seen": 1797798790.800924,
+    "ast_hash": "11f61fa6736a28d27fdf955dc5f971c5",
+    "semantic_hash": ""
+  },
+  "run.sh": {
+    "mtime": 1797512565.062352,
+    "seen": 1797535092.2453625,
+    "ast_hash": "9c7c0d69fed7337a43ca653ee7d3f2a2",
+    "semantic_hash": "9c7c0d69fed7337a43ca653ee7d3f2a2"
+  },
+  "scripts/update_index_html.py": {
+    "mtime": 1797512565.062352,
+    "seen": 1797535092.2453635,
+    "ast_hash": "e451e7c5dfee649f5adb2f89c2f5a6f3",
+    "semantic_hash": "e451e7c5dfee649f5adb2f89c2f5a6f3"
+  },
+  "tests/__init__.py": {
+    "mtime": 1797512565.062352,
+    "seen": 1797535092.2453642,
+    "ast_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "semantic_hash": "d41d8cd98f00b204e9800998ecf8427e"
+  },
+  "tests/conftest.py": {
+    "mtime": 1797512565.0628932,
+    "seen": 1797535092.2453651,
+    "ast_hash": "edffc96996ec353febdd470162ac5352",
+    "semantic_hash": "edffc96996ec353febdd470162ac5352"
+  },
+  "tests/test_agenda_e2e_3runs.py": {
+    "mtime": 1797512565.0628932,
+    "seen": 1797535092.245366,
+    "ast_hash": "4ab7d9c6e90c2b9529deee776e5e86b6",
+    "semantic_hash": "4ab7d9c6e90c2b9529deee776e5e86b6"
+  },
+  "tests/test_agent_loop.py": {
+    "mtime": 1797512565.0628932,
+    "seen": 1797535092.245367,
+    "ast_hash": "8c27909e53741a9628f36457391c2d5a",
+    "semantic_hash": "8c27909e53741a9628f36457391c2d5a"
+  },
+  "tests/test_attack_scenarios.py": {
+    "mtime": 1797512565.0628932,
+    "seen": 1797535092.2453678,
+    "ast_hash": "1511164c82345706c367fc30f5d5a6ec",
+    "semantic_hash": "1511164c82345706c367fc30f5d5a6ec"
+  },
+  "tests/test_automations.py": {
+    "mtime": 1797534207.6586447,
+    "seen": 1797535092.2453687,
+    "ast_hash": "6d4bded08c0ec4316afc63b9668e9e21",
+    "semantic_hash": "6d4bded08c0ec4316afc63b9668e9e21"
+  },
+  "tests/test_e2e_3runs.py": {
+    "mtime": 1797512565.0628932,
+    "seen": 1797535092.2453697,
+    "ast_hash": "c298ab717846021440b203d7f2b1e806",
+    "semantic_hash": "c298ab717846021440b203d7f2b1e806"
+  },
+  "tests/test_e2e_user_flows_3x.py": {
+    "mtime": 1797796691.2482197,
+    "seen": 1797798222.1684728,
+    "ast_hash": "4cb051a5193b6ed0f2080d8368ef628e",
+    "semantic_hash": ""
+  },
+  "tests/test_history.py": {
+    "mtime": 1797512565.0628932,
+    "seen": 1797535092.2453713,
+    "ast_hash": "7fe7559f9451e6d40fac0b3ca7861823",
+    "semantic_hash": "7fe7559f9451e6d40fac0b3ca7861823"
+  },
+  "tests/test_innovations.py": {
+    "mtime": 1797512565.0628932,
+    "seen": 1797535092.2453725,
+    "ast_hash": "716ec2ca23d3f136730dbf76e30a1ca1",
+    "semantic_hash": "716ec2ca23d3f136730dbf76e30a1ca1"
+  },
+  "tests/test_llm.py": {
+    "mtime": 1797512565.0628932,
+    "seen": 1797535092.2453732,
+    "ast_hash": "0269a3a115147a21ff4f8e17f548d7b3",
+    "semantic_hash": "0269a3a115147a21ff4f8e17f548d7b3"
+  },
+  "tests/test_major_upgrades.py": {
+    "mtime": 1797538194.1689825,
+    "seen": 1797538211.25913,
+    "ast_hash": "1ff23bbd2ec73ebe3f15adaf1f06442c",
+    "semantic_hash": ""
+  },
+  "tests/test_memory.py": {
+    "mtime": 1797512565.0628932,
+    "seen": 1797535092.245375,
+    "ast_hash": "f84eac5181ef86695575ba5d76f83334",
+    "semantic_hash": "f84eac5181ef86695575ba5d76f83334"
+  },
+  "tests/test_phase4_planning.py": {
+    "mtime": 1797512565.0628932,
+    "seen": 1797535092.245376,
+    "ast_hash": "82e8af44cf8f88c0bb1c3d094cf3c7de",
+    "semantic_hash": "82e8af44cf8f88c0bb1c3d094cf3c7de"
+  },
+  "tests/test_phase5_safety.py": {
+    "mtime": 1797512565.0628932,
+    "seen": 1797535092.2453768,
+    "ast_hash": "6fdb1711248fa758755faaa9dba2b0de",
+    "semantic_hash": "6fdb1711248fa758755faaa9dba2b0de"
+  },
+  "tests/test_phase6_triggers.py": {
+    "mtime": 1797512565.0628932,
+    "seen": 1797535092.2453778,
+    "ast_hash": "96cb28a4b1fd97be86276b46bf73863b",
+    "semantic_hash": "96cb28a4b1fd97be86276b46bf73863b"
+  },
+  "tests/test_phase7_ui.py": {
+    "mtime": 1797512565.0628932,
+    "seen": 1797535092.2453787,
+    "ast_hash": "9601f3c45fcaf424b187274f855ba2fd",
+    "semantic_hash": "9601f3c45fcaf424b187274f855ba2fd"
+  },
+  "tests/test_phase8_evaluation.py": {
+    "mtime": 1797512565.0628932,
+    "seen": 1797535092.24538,
+    "ast_hash": "f29d003673acbfca75ac6e6cd5a68b0d",
+    "semantic_hash": "f29d003673acbfca75ac6e6cd5a68b0d"
+  },
+  "tests/test_screen_sharing_e2e_3runs.py": {
+    "mtime": 1797512565.0628932,
+    "seen": 1797535092.2453806,
+    "ast_hash": "c880607429ec6d8812947c3ebd8d0754",
+    "semantic_hash": "c880607429ec6d8812947c3ebd8d0754"
+  },
+  "tests/test_security_hardening.py": {
+    "mtime": 1797512565.0628932,
+    "seen": 1797535092.2453814,
+    "ast_hash": "9e22bc28bc9c523da8780cacafdb9d51",
+    "semantic_hash": "9e22bc28bc9c523da8780cacafdb9d51"
+  },
+  "tests/test_skill_open_browser.py": {
+    "mtime": 1797512565.063189,
+    "seen": 1797535092.2453823,
+    "ast_hash": "8874c663998f9315944f5f07640a1abf",
+    "semantic_hash": "8874c663998f9315944f5f07640a1abf"
+  },
+  "tests/test_skills.py": {
+    "mtime": 1797512565.063189,
+    "seen": 1797535092.2453833,
+    "ast_hash": "79e90640d397c636b3023f38efa7dfb4",
+    "semantic_hash": "79e90640d397c636b3023f38efa7dfb4"
+  },
+  "tests/test_skills_extended.py": {
+    "mtime": 1797512565.063189,
+    "seen": 1797535092.2453842,
+    "ast_hash": "36116022084dd6b9d458afbe5ee75d1a",
+    "semantic_hash": "36116022084dd6b9d458afbe5ee75d1a"
+  },
+  "tests/test_super_agent.py": {
+    "mtime": 1797798846.8160543,
+    "seen": 1797798935.4166768,
+    "ast_hash": "adebdf914344f2f65776c1417a8a9940",
+    "semantic_hash": ""
+  },
+  "tests/test_ui_core.py": {
+    "mtime": 1797798912.1356604,
+    "seen": 1797798935.416679,
+    "ast_hash": "048e3b26a46601ca5f144a592168265b",
+    "semantic_hash": ""
+  },
+  "tests/test_ui_views_e2e_3runs.py": {
+    "mtime": 1797512565.063189,
+    "seen": 1797535092.245387,
+    "ast_hash": "885c286fe818b4b963764a0508b3cbce",
+    "semantic_hash": "885c286fe818b4b963764a0508b3cbce"
+  },
+  "three.min.js": {
+    "mtime": 1797512565.0651891,
+    "seen": 1797535092.245388,
+    "ast_hash": "eb8549863a97355411c3259a3f93b8e1",
+    "semantic_hash": "eb8549863a97355411c3259a3f93b8e1"
+  },
+  "verify_phases.py": {
+    "mtime": 1797512565.0651891,
+    "seen": 1797535092.245389,
+    "ast_hash": "38e627f07d325f5b6060396605d9931e",
+    "semantic_hash": "38e627f07d325f5b6060396605d9931e"
+  },
+  "GEMINI.md": {
+    "mtime": 1797512565.0526369,
+    "seen": 1797535092.24539,
+    "ast_hash": "67d88e9d0760c3ba54c75dfd9551c1c5",
+    "semantic_hash": "67d88e9d0760c3ba54c75dfd9551c1c5"
+  },
+  "PROBLEM_STATEMENT.md": {
+    "mtime": 1797512565.0526369,
+    "seen": 1797535092.245391,
+    "ast_hash": "e9618e9bd48d66837e279bd880e7ce69",
+    "semantic_hash": "e9618e9bd48d66837e279bd880e7ce69"
+  },
+  "PROJECT_EXPLANATION.md": {
+    "mtime": 1797771036.4205678,
+    "seen": 1797771216.065879,
+    "ast_hash": "6ef9280c6d071b88833e753bf232e279",
+    "semantic_hash": ""
+  },
+  "README.md": {
+    "mtime": 1797771036.410568,
+    "seen": 1797771216.06588,
+    "ast_hash": "cea31e9c5cbe64290998986f5ded50ab",
+    "semantic_hash": ""
+  },
+  "SYSTEM_ARCHITECTURE.md": {
+    "mtime": 1797771036.4155679,
+    "seen": 1797771216.0658813,
+    "ast_hash": "1130cc11fb9e6fbb97a71dca87f94459",
+    "semantic_hash": ""
+  },
+  "index.html": {
+    "mtime": 1797806119.8558428,
+    "seen": 1797806127.7481108,
+    "ast_hash": "7db69bcfb628d45a873ad040c1dc45d3",
+    "semantic_hash": ""
+  },
+  "ragnarok/ui/static/index.html": {
+    "mtime": 1797806108.4416945,
+    "seen": 1797806127.7481124,
+    "ast_hash": "7db69bcfb628d45a873ad040c1dc45d3",
+    "semantic_hash": ""
+  },
+  "requirements.txt": {
+    "mtime": 1797798546.712458,
+    "seen": 1797798790.8009856,
+    "ast_hash": "14c03988af66e254a1d9c4124e67ebdd",
+    "semantic_hash": ""
+  },
+  "ragnarok/ui/static/ragnarok_logo.png": {
+    "mtime": 1797512565.0596018,
+    "seen": 1797535092.2453973,
+    "ast_hash": "fd516d45bd0a739f0eb7902d49994558",
+    "semantic_hash": "fd516d45bd0a739f0eb7902d49994558"
+  },
+  "ragnarok/ui/static/ragnarok_logo_orig.jpg": {
+    "mtime": 1797512565.0596018,
+    "seen": 1797535092.245398,
+    "ast_hash": "46ffa1d7dc86c6a71261699c70957f6c",
+    "semantic_hash": "46ffa1d7dc86c6a71261699c70957f6c"
+  },
+  "ragnarok_logo.png": {
+    "mtime": 1797512565.062352,
+    "seen": 1797535092.2453988,
+    "ast_hash": "fd516d45bd0a739f0eb7902d49994558",
+    "semantic_hash": "fd516d45bd0a739f0eb7902d49994558"
+  },
+  "ragnarok_logo_orig.jpg": {
+    "mtime": 1797512565.062352,
+    "seen": 1797536471.4201882,
+    "ast_hash": "46ffa1d7dc86c6a71261699c70957f6c",
+    "semantic_hash": ""
+  },
+  ".planning/config.json": {
+    "mtime": 1797537015.6365747,
+    "seen": 1797537284.7640104,
+    "ast_hash": "13a39e08ef724a0d79acc17f3c31dc61",
+    "semantic_hash": ""
+  },
+  ".planning/graphs/.last-build-snapshot.json": {
+    "mtime": 1797537015.8705783,
+    "seen": 1797537284.764013,
+    "ast_hash": "5a8b67e08fe78b40e9cdec5c713483c0",
+    "semantic_hash": ""
+  },
+  ".planning/graphs/graph.json": {
+    "mtime": 1797593317.563444,
+    "seen": 1797771216.0657132,
+    "ast_hash": "7f2d0a27ee7e1241923114e4a326d995",
+    "semantic_hash": ""
+  },
+  ".planning/graphs/GRAPH_REPORT.md": {
+    "mtime": 1797593317.5654652,
+    "seen": 1797771216.065874,
+    "ast_hash": "44272052da04ed5d40d09f1b40219fc2",
+    "semantic_hash": ""
+  },
+  ".planning/graphs/graph.html": {
+    "mtime": 1797593317.565253,
+    "seen": 1797771216.0658755,
+    "ast_hash": "02cb28b5801bd175987fdea0fd816cbf",
+    "semantic_hash": ""
+  },
+  "ragnarok/skills/video_summarizer.py": {
+    "mtime": 1797798616.9469593,
+    "seen": 1797798790.800898,
+    "ast_hash": "1837992b7caf4e583e9e70fd655eabd4",
+    "semantic_hash": ""
+  },
+  ".planning/ROADMAP.md": {
+    "mtime": 1797771036.4305675,
+    "seen": 1797771216.0658715,
+    "ast_hash": "43906e8266d4969d007464e5c7ef6abe",
+    "semantic_hash": ""
+  },
+  ".planning/STATE.md": {
+    "mtime": 1797771036.4255676,
+    "seen": 1797771216.065873,
+    "ast_hash": "56dc58cb3abb9fc5464d3b0b6b36a981",
+    "semantic_hash": ""
+  },
+  "neon.ts": {
+    "mtime": 1797780217.5109346,
+    "seen": 1797782259.6423142,
+    "ast_hash": "33a3fc5c7a21eae39181a323c511c1ce",
+    "semantic_hash": ""
+  },
+  "package.json": {
+    "mtime": 1797780219.6988268,
+    "seen": 1797782259.6423159,
+    "ast_hash": "4824ef3aab1fa15867841f1402b5c850",
+    "semantic_hash": ""
+  },
+  "ragnarok/skills/stock_market.py": {
+    "mtime": 1797779167.029902,
+    "seen": 1797782259.6424065,
+    "ast_hash": "f45a537f749390ac2e3b47edbbbc3599",
+    "semantic_hash": ""
+  },
+  "ragnarok/skills/tavily_news.py": {
+    "mtime": 1797778785.5342774,
+    "seen": 1797782259.6424093,
+    "ast_hash": "bd616201db03cdcbc29fb20ed2482716",
+    "semantic_hash": ""
+  },
+  "ragnarok/storage/__init__.py": {
+    "mtime": 1797779385.893973,
+    "seen": 1797782259.642417,
+    "ast_hash": "6a173a2c34cf90aa03b58b198d5ef87f",
+    "semantic_hash": ""
+  },
+  "ragnarok/storage/cloud_stores.py": {
+    "mtime": 1797783187.7553854,
+    "seen": 1797791642.9833627,
+    "ast_hash": "38ebf7e4cd81cda1992f6c855b03babd",
+    "semantic_hash": ""
+  },
+  "tests/test_cloud_stores.py": {
+    "mtime": 1797781562.1144192,
+    "seen": 1797782259.6424482,
+    "ast_hash": "9eefd9573bb78d3cbfbf3965fdc5f365",
+    "semantic_hash": ""
+  },
+  "tests/test_stock_market.py": {
+    "mtime": 1797779032.1442246,
+    "seen": 1797782259.6424708,
+    "ast_hash": "71e18657d2c1e809e9223c393725afcf",
+    "semantic_hash": ""
+  },
+  "tests/test_tavily_news.py": {
+    "mtime": 1797778785.5482771,
+    "seen": 1797782259.6424732,
+    "ast_hash": "11585e442374f8649438cbd071653a4d",
+    "semantic_hash": ""
+  },
+  "tests/test_local_router.py": {
+    "mtime": 1797782935.7868133,
+    "seen": 1797791642.9833982,
+    "ast_hash": "58c5ff674dfdf6b76be9dcc6d6b66f21",
+    "semantic_hash": ""
+  },
+  "ragnarok/mcp/__init__.py": {
+    "mtime": 1797798681.5465808,
+    "seen": 1797798790.800832,
+    "ast_hash": "83c4803963b8d4e920d1484534f3fc5b",
+    "semantic_hash": ""
+  },
+  "ragnarok/mcp/server.py": {
+    "mtime": 1797798681.5635805,
+    "seen": 1797798790.8008332,
+    "ast_hash": "ad3577d9f5cb8cd9e089621ad20f7091",
+    "semantic_hash": ""
+  },
+  "ragnarok/prompt/__init__.py": {
+    "mtime": 1797798405.5374703,
+    "seen": 1797798790.8008482,
+    "ast_hash": "695da97dcc291b235b45aebc443e9705",
+    "semantic_hash": ""
+  },
+  "ragnarok/prompt/builder.py": {
+    "mtime": 1797798405.55347,
+    "seen": 1797798790.8008492,
+    "ast_hash": "5217d0178c4eb21128a5113322825ea8",
+    "semantic_hash": ""
+  },
+  "ragnarok/prompt/time_context.py": {
+    "mtime": 1797798405.5454702,
+    "seen": 1797798790.8008502,
+    "ast_hash": "5f38d312c0aa2f1473fc1ce4437527c2",
+    "semantic_hash": ""
+  },
+  "ragnarok/safety/owner_lock.py": {
+    "mtime": 1797798298.6837504,
+    "seen": 1797798790.80086,
+    "ast_hash": "3b2fae3b88e463f78b176322e42938a0",
+    "semantic_hash": ""
+  },
+  "ragnarok/safety/phone_link.py": {
+    "mtime": 1797798298.6767504,
+    "seen": 1797798790.8008623,
+    "ast_hash": "212b7a0aaeb64a5d26a627feac2d3bc7",
+    "semantic_hash": ""
+  },
+  "ragnarok/safety/ssrf.py": {
+    "mtime": 1797798298.6667507,
+    "seen": 1797798790.8008673,
+    "ast_hash": "6a9dd0605f0d8d56d5ae98ee54d8772b",
+    "semantic_hash": ""
+  },
+  "ragnarok/safety/taint.py": {
+    "mtime": 1797798298.6717505,
+    "seen": 1797798790.8008683,
+    "ast_hash": "c6c94cac8a0ed37a7f240667a36e49ee",
+    "semantic_hash": ""
+  },
+  "ragnarok/traces/__init__.py": {
+    "mtime": 1797798405.5774693,
+    "seen": 1797798790.8009055,
+    "ast_hash": "c01a30a9e81bd5b6e51ce90d8674f165",
+    "semantic_hash": ""
+  },
+  "ragnarok/traces/store.py": {
+    "mtime": 1797798405.603469,
+    "seen": 1797798790.8009064,
+    "ast_hash": "c346f528c7ff82a1fc5cd7b47fd60dff",
+    "semantic_hash": ""
+  },
+  "ragnarok/voice/__init__.py": {
+    "mtime": 1797798546.665459,
+    "seen": 1797798790.8009253,
+    "ast_hash": "cc2ec2de9d77da35570bf2cd81c8c331",
+    "semantic_hash": ""
+  },
+  "ragnarok/voice/echo.py": {
+    "mtime": 1797798546.6874585,
+    "seen": 1797798790.800926,
+    "ast_hash": "01c24e7c3c3c42fa9298576bd169ad07",
+    "semantic_hash": ""
+  },
+  "ragnarok/voice/voice_id.py": {
+    "mtime": 1797798546.6764586,
+    "seen": 1797798790.800927,
+    "ast_hash": "0f33094ffa996b31eab42c469d87eff9",
+    "semantic_hash": ""
+  },
+  "ragnarok/workflow/__init__.py": {
+    "mtime": 1797798405.5604699,
+    "seen": 1797798790.800928,
+    "ast_hash": "6a5219f2ff50cc5cdfc5273b63fc7d16",
+    "semantic_hash": ""
+  },
+  "ragnarok/workflow/engine.py": {
+    "mtime": 1797798405.5684698,
+    "seen": 1797798790.800929,
+    "ast_hash": "d419e28e848a3a458f9f8910d7b84b71",
+    "semantic_hash": ""
+  },
+  "tests/test_openultron_upgrades.py": {
+    "mtime": 1797804026.0702384,
+    "seen": 1797804042.3782833,
+    "ast_hash": "247abcb6297400997c4d9b90e74f9a31",
+    "semantic_hash": ""
+  },
+  "OPENULTRON_VS_RAGNAROK.md": {
+    "mtime": 1797798266.7084327,
+    "seen": 1797798790.8009775,
+    "ast_hash": "2ed3ed70b8e5291137debee1bc1efd50",
+    "semantic_hash": ""
+  },
+  "desktop-tauri/Cargo.toml": {
+    "mtime": 1797801758.2217915,
+    "seen": 1797801784.7082894,
+    "ast_hash": "e71166fe57d70389084b6833f5eefd82",
+    "semantic_hash": ""
+  },
+  "desktop-tauri/build.rs": {
+    "mtime": 1797801758.29279,
+    "seen": 1797801784.7082913,
+    "ast_hash": "1be34a5c61c2c35365de3dab14298f0b",
+    "semantic_hash": ""
+  },
+  "desktop-tauri/src/main.rs": {
+    "mtime": 1797801758.334789,
+    "seen": 1797801784.7082932,
+    "ast_hash": "65720ca557031d1ccee1337b9d8b81bb",
+    "semantic_hash": ""
+  },
+  "desktop-tauri/tauri.conf.json": {
+    "mtime": 1797803851.8429668,
+    "seen": 1797803915.5021467,
+    "ast_hash": "bc3abffe227a32152f0bef56aef83dd1",
+    "semantic_hash": ""
+  },
+  "ragnarok/desktop/app.py": {
+    "mtime": 1797804011.0053341,
+    "seen": 1797804042.3781395,
+    "ast_hash": "9065fc5908b7c03cd59a1c9e5bcc0d85",
+    "semantic_hash": ""
+  },
+  "ragnarok/desktop/pilot_guard.py": {
+    "mtime": 1797801757.9907963,
+    "seen": 1797801784.7083216,
+    "ast_hash": "925915ed89e1e57cf8951c88984b4adf",
+    "semantic_hash": ""
+  },
+  "scripts/install_desktop_app.sh": {
+    "mtime": 1797801758.1687925,
+    "seen": 1797801784.708439,
+    "ast_hash": "de2a5f4214d23c278ccaf285ed7a6e87",
+    "semantic_hash": ""
+  },
+  "ragnarok/agent/reasoning_harness.py": {
+    "mtime": 1797804019.3913813,
+    "seen": 1797804042.3781276,
+    "ast_hash": "05a4b77cbb7c1b64f7c1811886852b41",
+    "semantic_hash": ""
+  },
+  "ragnarok/desktop/overlay.py": {
+    "mtime": 1797804019.4173806,
+    "seen": 1797804042.3781407,
+    "ast_hash": "9bc9e18bccb88835c39118c6a3e26d0f",
+    "semantic_hash": ""
+  },
+  "ragnarok/voice/wake_daemon.py": {
+    "mtime": 1797804019.44038,
+    "seen": 1797804042.3782578,
+    "ast_hash": "a6d22b84577199b8cf0ecb4321995766",
+    "semantic_hash": ""
+  },
+  "RAGNAROK_COMPLETE_ARCHITECTURE.md": {
+    "mtime": 1797804424.1747122,
+    "seen": 1797806127.7480998,
+    "ast_hash": "f3adc364dae66f743b3dbb08be2b317a",
+    "semantic_hash": ""
+  },
+  "RAGNAROK_COMPLETE_ARCHITECTURE.pdf": {
+    "mtime": 1797804573.1785166,
+    "seen": 1797806127.748115,
+    "ast_hash": "7db8e87d315c548dd6e8e67ce8c501c2",
+    "semantic_hash": ""
+  },
+  "docs/architecture_pages/page_01_cover.pdf": {
+    "mtime": 1797804824.1901336,
+    "seen": 1797806127.748116,
+    "ast_hash": "e3d8a50036eea9ffa057d697365b9049",
+    "semantic_hash": ""
+  },
+  "docs/architecture_pages/page_02_executive_summary_and_architecture.pdf": {
+    "mtime": 1797804824.2781317,
+    "seen": 1797806127.748117,
+    "ast_hash": "0e0cdc1b5497ba66a6105ef9133a7251",
+    "semantic_hash": ""
+  },
+  "docs/architecture_pages/page_03_workflows_and_pipelines.pdf": {
+    "mtime": 1797804824.3491302,
+    "seen": 1797806127.748118,
+    "ast_hash": "0797f61e80768e0aad87490bea10b658",
+    "semantic_hash": ""
+  },
+  "docs/architecture_pages/page_04_er_diagram_and_databases.pdf": {
+    "mtime": 1797804824.4401283,
+    "seen": 1797806127.748119,
+    "ast_hash": "0165a3bab8f3f8f3aee55727888ba017",
+    "semantic_hash": ""
+  },
+  "docs/architecture_pages/page_05_llm_models_and_agent_subsystems.pdf": {
+    "mtime": 1797804824.5171266,
+    "seen": 1797806127.7481198,
+    "ast_hash": "b38c668dc81e06fb8590359fc62530f6",
+    "semantic_hash": ""
+  },
+  "docs/architecture_pages/page_06_skills_catalog.pdf": {
+    "mtime": 1797804824.595125,
+    "seen": 1797806127.7481208,
+    "ast_hash": "10028db9c21123cc9c0081b50d687e35",
+    "semantic_hash": ""
+  },
+  "docs/architecture_pages/page_07_api_routes_part1.pdf": {
+    "mtime": 1797804824.6121244,
+    "seen": 1797806127.7481217,
+    "ast_hash": "59c7ec1a136f2252ffbf3b19bd4fc09b",
+    "semantic_hash": ""
+  },
+  "docs/architecture_pages/page_08_api_routes_part2.pdf": {
+    "mtime": 1797804824.683123,
+    "seen": 1797806127.748123,
+    "ast_hash": "655955ed83d0cb62bbec897aeae98a96",
+    "semantic_hash": ""
+  },
+  "docs/architecture_pages/page_09_api_routes_part3.pdf": {
+    "mtime": 1797804824.7531216,
+    "seen": 1797806127.7481236,
+    "ast_hash": "0edd36c2a06a1569dac2cb35b3d89f8a",
+    "semantic_hash": ""
+  },
+  "docs/architecture_pages/page_10_mcp_security_and_desktop.pdf": {
+    "mtime": 1797804824.8081203,
+    "seen": 1797806127.7481246,
+    "ast_hash": "6527066914701d8ab54dc43bd7c0a384",
+    "semantic_hash": ""
+  },
+  "docs/architecture_pages/page_11_env_vars_and_commands.pdf": {
+    "mtime": 1797804824.8881187,
+    "seen": 1797806127.7481256,
+    "ast_hash": "36d3dee49de4b544d23a31eb2c9c809a",
+    "semantic_hash": ""
+  },
+  "docs/architecture_pages/page_12_notes_and_overflow.pdf": {
+    "mtime": 1797804824.9351177,
+    "seen": 1797806127.7481265,
+    "ast_hash": "b4363fc7ead9063cac3198bd9eed6970",
+    "semantic_hash": ""
+  },
+  "package-lock.json": {
+    "mtime": 1797780219.7065256,
+    "seen": 1797782259.6424985,
+    "ast_hash": "27b3359c4b3aa311ce523adf953b061e",
+    "semantic_hash": ""
+  }
+}

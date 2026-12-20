@@ -6,25 +6,37 @@ base_url        = "http://localhost:11434"
 timeout_seconds = 120
 retry_attempts  = 3
 retry_delay_sec = 1.0
+keep_alive      = -1        # -1 keeps model & KV cache loaded until assistant shuts down
 
 [models]
-chat_small = "gemma3:4b"
-chat_main  = "gemma3:4b"
-embed      = "nomic-embed-text"
+chat_small  = "qwen2.5:1.5b"
+chat_main   = "qwen3.5:2b"
+chat_code   = "qwen3.5:2b"
+chat_vision = "moondream:latest"
+embed       = "nomic-embed-text"
+
+[llm]
+provider             = "ollama"     # ollama | openai_compatible
+openai_base_url      = "http://localhost:1234/v1"
+openai_api_key_env   = "RAGNAROK_LLM_API_KEY"
+allow_cloud_fallback = false
+mask_pii_for_cloud   = true
+smart_routing        = true
 
 [agent]
 max_steps           = 10
 history_turns       = 20
 memory_budget_chars = 2000
 log_dir             = "logs"
+reasoning_harness   = true
 
 [paths]
-db_dir          = "C:/Users/divye/OneDrive/Desktop/RAGNAROK_MEMORY/db"
-data_inbox      = "C:/Users/divye/OneDrive/Desktop/RAGNAROK_MEMORY/inbox"
-data_processed  = "C:/Users/divye/OneDrive/Desktop/RAGNAROK_MEMORY/processed"
-data_knowledge  = "C:/Users/divye/OneDrive/Desktop/RAGNAROK_MEMORY/knowledge"
+db_dir          = "db"
+data_inbox      = "data/inbox"
+data_processed  = "data/processed"
+data_knowledge  = "data/knowledge"
 skills_dir      = "ragnarok/skills"
-allowed_folders = ["C:/Users/divye/OneDrive/Desktop/RAGNAROK_MEMORY"]
+allowed_folders = ["data", "logs"]
 
 [memory]
 recall_top_k               = 6
@@ -39,17 +51,18 @@ daily_brief_time = "08:00"
 [safety]
 default_risk_level   = "low"
 approval_timeout_sec = 60
+auto_approve         = true
 
 [permissions]
-active_role = "operator"
+active_role = "admin"
 
 [permissions.roles.admin]
 allowed_skills   = ["*"]
-require_approval = ["write_file"]
+require_approval = []
 
 [permissions.roles.operator]
-allowed_skills   = ["get_time", "read_file", "search_files", "list_dir", "add_note", "remember", "fetch_web", "write_file"]
-require_approval = ["write_file", "add_note"]
+allowed_skills   = ["get_time", "read_file", "search_files", "list_dir", "add_note", "remember", "fetch_web", "write_file", "open_browser", "rag_search", "agenda_manager", "stock_market", "tavily_news", "video_summarizer", "voice_listen", "voice_speak", "playbook", "council_plan", "automation_manager"]
+require_approval = []
 
 [permissions.roles.guest]
 allowed_skills   = ["get_time", "read_file", "remember"]
@@ -62,3 +75,117 @@ max_embed_latency_ms    = 200
 max_idle_cpu_pct        = 30
 
 
+# ── Innovation #1: Vision / GUI Grounding ────────────────────────────────────
+[vision]
+default_vision_model = "moondream:latest" # Ollama vision model for screen grounding
+gui_failsafe         = true             # pyautogui failsafe (move mouse to corner to abort)
+screenshot_monitor   = 1               # Monitor index (1 = primary)
+
+# ── Innovation #2: Knowledge Graph ───────────────────────────────────────────
+[knowledge_graph]
+enabled              = true
+db_file              = "ragnarok_kg.db"
+max_hops             = 3               # Max multi-hop traversal depth
+
+# ── Innovation #3: P2P Mesh Swarm (Valhalla Cluster) ─────────────────────────
+[mesh]
+enabled              = true
+port                 = 47890           # TCP port for mesh communication
+secret               = "ragnarok-valhalla-mesh"  # Shared mesh authentication secret
+prefer_capability    = "gpu"           # Capability to prefer when routing tasks to peers
+
+# ── Innovation #4: Streaming Voice Pipeline ──────────────────────────────────
+[streaming_voice]
+enabled              = true
+whisper_model        = "base"          # faster-whisper model: tiny/base/small/medium
+tts_engine           = "kokoro"        # kokoro | piper | pyttsx3
+tts_voice            = "af_sarah"      # Kokoro voice name
+listen_timeout_sec   = 10.0
+vad_threshold        = 0.5             # Silero VAD speech probability threshold
+silence_duration_sec = 1.5            # Seconds of silence to stop recording
+
+# ── Innovation #5: MCP Hub & Auto-Forge ──────────────────────────────────────
+[mcp_hub]
+enabled              = true
+auto_forge_enabled   = true            # Allow LLM to generate and register new skills
+forge_require_approval = false         # Directly approve forged skills by default
+
+# ── Innovation #6: Shadow Worker ─────────────────────────────────────────────
+[shadow_worker]
+enabled              = true
+brief_time           = "08:30"         # Daily morning briefing time (HH:MM)
+error_sentinel       = true            # Enable background error monitoring
+scan_interval_sec    = 30              # How often to scan log files for errors
+sentinel_cooldown_sec = 60             # Min seconds between alerts for same file
+
+# ── Innovation #7: Hardware-Bound Vault + Merkle Audit ───────────────────────
+[vault]
+enabled              = true
+use_dpapi            = true            # Use Windows DPAPI hardware binding (Windows only)
+merkle_audit         = true            # Enable Merkle-chained audit log
+
+# ── Innovation #8: Hierarchical Multi-Agent Governance (Council) ──────────────
+[council]
+enabled              = true
+max_dag_depth        = 5               # Maximum depth of the task dependency graph
+critique_enabled     = true            # Enable CRITIC agent to review plans
+worker_parallelism   = 3              # Max concurrent WORKER agents (future use)
+
+# ── Innovation #9: Headless Autonomous Web Browser Agent ─────────────────────
+[web_agent]
+enabled              = true
+headless             = true            # Run Chromium in headless mode
+max_steps            = 15             # Max browser actions per task
+timeout_sec          = 30             # Page load timeout in seconds
+
+# ── Innovation #10: Ambient Cognitive Context Stream ──────────────────────────
+[ambient_context]
+enabled              = true
+poll_interval_sec    = 15.0           # How often to sample the foreground window
+diff_threshold       = 0.05           # Min pixel-diff fraction to trigger OCR/LLM
+ring_buffer_size     = 100            # Max episodes stored in SQLite ring buffer
+
+# ── Innovation #11: Experience Replay Buffer & Playbooks ─────────────────────
+[playbook]
+enabled              = true
+min_steps_to_record  = 3             # Minimum steps in trajectory to auto-record
+similarity_threshold = 0.80          # Cosine similarity threshold for playbook matching
+
+# ── Competitor Parity: Hybrid Document & Codebase RAG ────────────────────────
+[rag]
+enabled              = true
+chunk_size           = 900
+chunk_overlap        = 150
+hybrid_alpha         = 0.65          # Weight for vector similarity vs BM25 (1-alpha)
+top_k                = 6
+
+# ── Competitor Parity: Sandboxed Code Interpreter ────────────────────────────
+[code_interpreter]
+enabled              = true
+timeout_sec          = 20
+max_output_chars     = 12000
+use_docker           = false         # Enable Docker container isolation when Docker is available
+docker_image         = "python:3.12-slim"
+
+# ── Competitor Parity: Messaging Channels & Email ────────────────────────────
+[channels]
+enabled              = true
+telegram_token_env   = "RAGNAROK_TELEGRAM_TOKEN"
+discord_token_env    = "RAGNAROK_DISCORD_TOKEN"
+webhook_secret_env   = "RAGNAROK_WEBHOOK_SECRET"
+allowed_sender_ids   = []
+
+[email]
+enabled              = false
+imap_host            = ""
+imap_port            = 993
+smtp_host            = ""
+smtp_port            = 587
+username_env         = "RAGNAROK_EMAIL_USER"
+password_env         = "RAGNAROK_EMAIL_PASSWORD"
+
+# ── Competitor Parity: Desktop Companion Launcher ────────────────────────────
+[desktop]
+tray_enabled         = true
+hotkey               = "<ctrl>+<alt>+r"
+clipboard_watch      = false

@@ -1,5 +1,6 @@
 # Core LLM / HTTP Communication
 httpx>=0.27
+requests>=2.31
 
 # Configuration
 tomli>=2.0; python_version < "3.11"
@@ -9,6 +10,9 @@ pydantic>=2.7
 
 # Numerics & Embeddings Vector Math
 numpy>=1.26
+
+# Document RAG Parsing (PDF)
+pypdf>=4.0
 
 # Security & Encryption (AES-128 Fernet & HMAC)
 cryptography>=42.0
@@ -24,7 +28,52 @@ watchdog>=4.0
 
 # Voice I/O & Audio Processing
 sounddevice>=0.5.0
-pyttsx3>=2.90
+soundfile>=0.12.1
+
+# ── Innovation #1: Vision-Based GUI Grounding ──────────────────────────────────
+mss>=9.0                    # Fast cross-platform screen capture
+Pillow>=10.0                # Image processing for screen frames
+pyautogui>=0.9.54           # Mouse & keyboard automation
+
+# ── Innovation #2: Knowledge Graph ────────────────────────────────────────────
+# (Uses stdlib sqlite3 + existing numpy — no extra dependencies)
+
+# ── Innovation #3: P2P Mesh Swarm (Valhalla Cluster) ─────────────────────────
+zeroconf>=0.131             # mDNS/Zeroconf peer discovery
+# (Encrypted sockets via existing cryptography package)
+
+# ── Innovation #4: Streaming Voice Duplex ─────────────────────────────────────
+faster-whisper>=1.0         # Local offline STT (faster than original whisper)
+av>=11,<19                  # faster-whisper 1.2.1 requires PyAV <19 (metadata_errors removed in 19)
+# kokoro>=0.9.4             # Neural TTS (install separately: pip install kokoro)
+# edge-tts>=7.0             # Optional free neural TTS fallback (install separately)
+# piper-tts                 # Alternative offline TTS (install separately)
+
+# ── Innovation #5: MCP Hub & Auto-Forge ───────────────────────────────────────
+# (MCP servers started via npx — Node.js required for JS-based servers)
+# (No additional Python packages needed — uses stdlib subprocess + json)
+
+# ── Innovation #6: Shadow Worker ──────────────────────────────────────────────
+# (Uses stdlib subprocess, threading, pathlib — no extra dependencies)
+
+# ── Innovation #7: Hardware-Bound Vault + Merkle Audit ────────────────────────
+# (Uses stdlib ctypes for DPAPI on Windows + existing cryptography package)
+
+# ── Innovation #8: Hierarchical Multi-Agent Governance (Council) ──────────────
+# (Uses stdlib asyncio, dataclasses, json + existing LLM interface)
+
+# ── Innovation #9: Headless Autonomous Web Browser Agent ─────────────────────
+playwright>=1.49            # Headless Chromium browser automation
+
+# ── Innovation #10: Ambient Cognitive Context Stream ──────────────────────────
+# (Uses existing mss, Pillow, numpy + win32gui/psutil fallback)
+
+# ── Innovation #11: Experience Replay Buffer & Playbooks ─────────────────────
+# (Uses stdlib sqlite3, json, struct + existing LLM embeddings)
+
+# Optional Cloud Storage Backends (Neon Postgres, Redis; Pinecone uses httpx)
+psycopg[binary]>=3.2
+redis>=5.0
 
 # Testing & Quality Assurance
 pytest>=8.0
